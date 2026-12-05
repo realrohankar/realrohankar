@@ -1,1 +1,1 @@
-![Rick Astley](./assets/RickAstleyGIF%20(2).gif)
+![See Y'all Tomorrow](https://i.imgur.com/wtHgVB1.gif)
